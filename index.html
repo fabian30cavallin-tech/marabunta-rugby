@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portal deportivo del Club Marabunta Rugby." />
+    <title>Marabunta Rugby | Portal deportivo</title>
+    <link rel="icon" href="assets/marabunta-logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell nav-wrap">
+        <a class="brand" href="#inicio" aria-label="Marabunta Rugby, inicio">
+          <img src="assets/marabunta-logo.png" alt="Escudo de Marabunta Rugby" />
+          <span><strong>MARABUNTA</strong><small>RUGBY CLUB</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menú</button>
+        <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+          <a class="active" href="#inicio">Inicio</a>
+          <a href="#planteles">Planteles</a>
+          <a href="#rendimiento">Rendimiento</a>
+          <a href="#planificaciones">Planificaciones</a>
+          <a href="#asistencia">Asistencia</a>
+          <a href="#biblioteca">Biblioteca académica</a>
+        </nav>
+        <div class="season-switch" aria-label="Seleccionar temporada">
+          <a class="club-button active" href="#inicio">2026</a>
+          <a class="club-button" href="#inicio">2027</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <h1>Todos los datos.<br><span>Un solo club.</span></h1>
+            <p>Resultados, preparación física, asistencia y seguimiento de las categorías juveniles e intermedias.</p>
+            <p class="location">Cipolletti, Río Negro · #VNNQ</p>
+          </div>
+          <div class="hero-emblem">
+            <img src="assets/marabunta-logo.png" alt="Escudo oficial de Marabunta Rugby" />
+          </div>
+        </div>
+      </section>
+
+      <section class="summary shell" aria-label="Resumen deportivo">
+        <article>
+          <span class="summary-label">Primera</span>
+          <strong>756</strong>
+          <small>puntos a favor</small>
+        </article>
+        <article>
+          <span class="summary-label">Intermedia</span>
+          <strong>645</strong>
+          <small>puntos a favor</small>
+        </article>
+        <article>
+          <span class="summary-label">Victorias M15</span>
+          <strong>12</strong>
+          <small>de 20 partidos</small>
+        </article>
+        <article>
+          <span class="summary-label">Asistencia M18</span>
+          <strong>62%</strong>
+          <small>promedio anual del primer grupo</small>
+        </article>
+      </section>
+
+      <section id="rendimiento" class="section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Temporada 2026</p>
+              <h2>Rendimiento por categoría</h2>
+            </div>
+            <div class="category-tabs" role="tablist" aria-label="Categorías">
+              <button class="tab active" type="button" data-category="primera">Primera</button>
+              <button class="tab" type="button" data-category="intermedia">Intermedia</button>
+              <button class="tab" type="button" data-category="m18">M18</button>
+              <button class="tab" type="button" data-category="m2">M2</button>
+              <button class="tab" type="button" data-category="m16">M16</button>
+              <button class="tab" type="button" data-category="m1">M1</button>
+              <button class="tab" type="button" data-category="m15">M15</button>
+            </div>
+          </div>
+
+          <div class="performance-card">
+            <div class="performance-main">
+              <p id="category-label">Plantel Superior</p>
+              <h3 id="category-record">12 victorias · 6 derrotas</h3>
+              <div class="scoreline">
+                <div><strong id="points-for">691</strong><span>Puntos a favor</span></div>
+                <b>:</b>
+                <div><strong id="points-against">387</strong><span>Puntos en contra</span></div>
+              </div>
+            </div>
+            <div class="chart" aria-label="Balance de puntos">
+              <div class="chart-labels"><span>A favor</span><strong id="bar-for-label">691</strong></div>
+              <div class="bar"><span id="bar-for" style="width: 64%"></span></div>
+              <div class="chart-labels"><span>En contra</span><strong id="bar-against-label">387</strong></div>
+              <div class="bar against"><span id="bar-against" style="width: 36%"></span></div>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article><span>Promedio por partido</span><strong id="average-for">38.4</strong><small>a favor</small></article>
+            <article><span>Máximo goleador</span><strong id="maximum">93</strong><small>mejor marcador</small></article>
+            <article><span>Partidos jugados</span><strong id="matches">18</strong><small>temporada 2026</small></article>
+            <article><span>Diferencia</span><strong id="difference">+304</strong><small>puntos totales</small></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="planteles" class="section planteles-section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Planteles oficiales</p>
+              <h2>Fichas deportivas</h2>
+            </div>
+            <p class="result-count" id="result-count">0 deportistas</p>
+          </div>
+
+          <div class="athlete-filters" aria-label="Filtros de deportistas">
+            <div class="filter-field"><label for="name-filter">Nombre</label><input id="name-filter" type="search" placeholder="Nombre" /></div>
+            <div class="filter-field"><label for="surname-filter">Apellido</label><input id="surname-filter" type="search" placeholder="Apellido" /></div>
+            <div class="filter-field"><label for="age-filter">Edad</label><select id="age-filter"><option value="">Todas</option><option value="15">15 años</option><option value="16">16 años</option><option value="18">18 años</option></select></div>
+            <div class="filter-field"><label for="sport-filter">Deporte</label><select id="sport-filter"><option value="">Todos los deportes</option><option value="Rugby masculino">Rugby masculino</option><option value="Rugby femenino">Rugby femenino</option><option value="Hockey">Hockey</option></select></div>
+            <div class="filter-field"><label for="category-filter">Categoría / plantel</label><select id="category-filter"><option value="">Todas</option><option value="Primera">Plantel superior masculino</option><option value="Intermedia">Intermedia masculina</option><option value="M15">M15 masculino</option><option value="M16">M16 masculino</option><option value="M18">M18 masculino</option></select></div>
+            <div class="filter-field"><label for="height-filter">Altura mínima</label><input id="height-filter" type="number" min="120" max="220" placeholder="cm" /></div>
+            <div class="filter-field"><label for="weight-filter">Peso mínimo</label><input id="weight-filter" type="number" min="30" max="180" placeholder="kg" /></div>
+            <div class="filter-field"><label for="test-filter">Test</label><select id="test-filter"><option value="">Todos los tests</option><option value="cmj">CMJ</option><option value="abalakov">ABALAKOV</option><option value="horizontal">Salto horizontal</option><option value="bronco">Bronco test</option><option value="courseNavette">Course Navette</option><option value="gps">Datos GPS</option></select></div>
+            <div class="filter-field wide"><label for="injury-filter">Estado / lesión</label><select id="injury-filter"><option value="">Todos</option><option value="lesionado">Lesionado</option><option value="libre">Libre / sin lesión registrada</option></select></div>
+          </div>
+          <div class="injury-registry">
+            <div class="injury-heading">
+              <p class="section-kicker">Seguimiento médico</p>
+              <h3>Registro de lesiones</h3>
+            </div>
+            <div class="injury-form">
+              <div class="filter-field"><label for="injury-player">Deportista</label><input id="injury-player" type="text" list="injury-player-list" placeholder="Nombre y apellido" /><datalist id="injury-player-list"></datalist></div>
+              <div class="filter-field"><label for="injury-date">Fecha</label><input id="injury-date" type="date" /></div>
+              <div class="filter-field"><label for="injury-type">Lesión</label><input id="injury-type" type="text" placeholder="Ej: distensión de isquios" /></div>
+              <div class="filter-field"><label for="injury-status">Estado</label><select id="injury-status"><option>Activa</option><option>En recuperación</option><option>Recuperada</option></select></div>
+              <div class="filter-field"><label for="injury-return">Regreso estimado</label><input id="injury-return" type="date" /></div>
+              <button id="add-injury" type="button" class="clear-filters">Registrar lesión</button>
+            </div>
+            <div id="injury-list" class="injury-list"></div>
+          </div>
+          <button id="clear-filters" class="clear-filters" type="button">Limpiar filtros</button>
+          <div class="players-grid" id="players-grid"></div>
+        </div>
+      </section>
+
+      <section id="planificaciones" class="section preparation-section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Documentación mensual</p>
+              <h2>Planificaciones</h2>
+            </div>
+          </div>
+          <div class="planning-upload">
+            <div class="filter-field"><label for="plan-category">Categoría</label><select id="plan-category"><option value="M15">M15</option><option value="M16">M16</option><option value="M18">M18</option><option value="Primera">Primera</option><option value="Intermedia">Intermedia</option></select></div>
+            <div class="filter-field"><label for="plan-month">Mes</label><select id="plan-month"><option>Enero</option><option>Febrero</option><option>Marzo</option><option>Abril</option><option>Mayo</option><option>Junio</option><option>Julio</option><option>Agosto</option><option>Septiembre</option><option>Octubre</option><option>Noviembre</option><option>Diciembre</option></select></div>
+            <div class="filter-field wide"><label for="plan-file">Plan mensual PDF</label><input id="plan-file" type="file" accept=".pdf,application/pdf" /></div>
+            <button id="add-plan" type="button" class="clear-filters">Agregar planificación</button>
+          </div>
+          <div id="planning-preview" class="planning-preview" aria-live="polite"></div>
+          <div id="planning-list" class="planning-list"></div>
+        </div>
+      </section>
+
+      <section id="asistencia" class="section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Seguimiento anual</p>
+              <h2>Asistencia y disponibilidad</h2>
+            </div>
+            <div class="attendance-filters">
+              <label for="attendance-year">Año</label>
+              <select id="attendance-year"><option value="2026">2026</option><option value="2027">2027</option></select>
+              <label for="attendance-month">Mes</label>
+              <select id="attendance-month">
+                <option value="">Año completo</option>
+                <option>Enero</option><option>Febrero</option><option>Marzo</option><option>Abril</option>
+                <option>Mayo</option><option>Junio</option><option>Julio</option><option>Agosto</option>
+                <option>Septiembre</option><option>Octubre</option><option>Noviembre</option><option>Diciembre</option>
+              </select>
+              <label for="attendance-name">Deportista</label>
+              <input id="attendance-name" type="search" placeholder="Nombre o apellido" />
+              <label for="attendance-category">Categoría</label>
+              <select id="attendance-category"><option value="">Todas</option><option value="M15">M15</option><option value="M16">M16</option><option value="M18">M18</option><option value="M1">M1</option><option value="M2">M2</option><option value="Intermedia">Intermedia</option><option value="Primera">Primera</option><option value="Rugby femenino">Rugby femenino</option></select>
+              <label class="attendance-toggle"><input id="attendance-absent-only" type="checkbox" /> Solo ausentes</label>
+              <button id="download-attendance-pdf" type="button" class="pdf-button">Descargar PDF mensual</button>
+              <button id="save-attendance" type="button" class="pdf-button">Guardar asistencia</button>
+            </div>
+          </div>
+          <div id="attendance-list" class="attendance-list"></div>
+        </div>
+      </section>
+
+      <section id="biblioteca" class="section library-section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Recursos institucionales</p>
+              <h2>Biblioteca académica</h2>
+            </div>
+            <div class="position-tabs" role="group" aria-label="Filtro Biblioteca académica">
+              <button class="position-tab active" type="button" data-library="todos">Todos</button>
+              <button class="position-tab" type="button" data-library="tecnica">Técnica</button>
+              <button class="position-tab" type="button" data-library="pedagogica">Pedagógica</button>
+            </div>
+          </div>
+          <div class="library-upload">
+            <div class="filter-field"><label for="library-area">Área</label><select id="library-area"><option value="tecnica">Técnica</option><option value="pedagogica">Pedagógica</option></select></div>
+            <div class="filter-field"><label for="library-title">Título</label><input id="library-title" type="text" placeholder="Nombre del material" /></div>
+            <div class="filter-field wide"><label for="library-file">Archivo de consulta</label><input id="library-file" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx" /></div>
+            <button id="add-library-material" type="button" class="clear-filters">Agregar material</button>
+          </div>
+          <div class="library-grid" id="library-grid">
+            <article data-library="tecnica"><span>Técnica</span><h3>Plan de fuerza M18</h3><p>Marzo–abril y mayo–junio.</p></article>
+            <article data-library="tecnica"><span>Técnica</span><h3>Preparación física M2</h3><p>Marzo a agosto 2026.</p></article>
+            <article data-library="pedagogica"><span>Pedagógica</span><h3>Test físicos 2026</h3><p>Bronco, CMJ, ABALAKOV y tallas.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="#inicio"><img src="assets/marabunta-logo.png" alt="" /><span><strong>MARABUNTA</strong><small>RUGBY CLUB</small></span></a>
+        <p>Portal deportivo 2026</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

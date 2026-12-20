@@ -1,0 +1,5458 @@
+[
+  {
+    "name": "ACUÑA BALTASAR",
+    "firstName": "ACUÑA",
+    "lastName": "BALTASAR",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 166,
+    "weight": 52,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.41,
+        "sh": 212,
+        "cmj": 33.2,
+        "abalakov": 38.5,
+        "talla": 166,
+        "peso": 52
+      },
+      "Junio-Julio": {
+        "bronco": 5.11,
+        "sh": 210,
+        "cmj": 37.4,
+        "abalakov": 45.3,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 230,
+        "sh": 35.3,
+        "cmj": 45.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ARAVENA MIRKO",
+    "firstName": "ARAVENA",
+    "lastName": "MIRKO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.45,
+        "sh": 206,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ARAVENA GENA",
+    "firstName": "ARAVENA",
+    "lastName": "GENA",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 214,
+        "sh": 38.5,
+        "cmj": 42.9,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "BUFFA JUAN",
+    "firstName": "BUFFA",
+    "lastName": "JUAN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 180,
+    "weight": 73.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.2,
+        "sh": 214,
+        "cmj": 40.8,
+        "abalakov": 44.1,
+        "talla": 180,
+        "peso": 73.5
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 223,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 181,
+        "peso": 73.5
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CABO JOAQUIN",
+    "firstName": "CABO",
+    "lastName": "JOAQUIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 170,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6,
+        "sh": 210,
+        "cmj": 32.1,
+        "abalakov": 37.4,
+        "talla": 170,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": 5.37,
+        "sh": 196,
+        "cmj": 33.1,
+        "abalakov": 40.8,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 210,
+        "sh": 30.1,
+        "cmj": 38.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CANDIA TOMAS",
+    "firstName": "CANDIA",
+    "lastName": "TOMAS",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 180,
+    "weight": 80,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.59,
+        "sh": 180,
+        "cmj": 23.9,
+        "abalakov": 29.2,
+        "talla": 180,
+        "peso": 80
+      },
+      "Junio-Julio": {
+        "bronco": 5.55,
+        "sh": 191,
+        "cmj": 32.1,
+        "abalakov": 36.3,
+        "talla": 179,
+        "peso": 81.5
+      },
+      "Noviembre": {
+        "bronco": 209,
+        "sh": 30.1,
+        "cmj": 37.4,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CARRASCO GASPAR",
+    "firstName": "CARRASCO",
+    "lastName": "GASPAR",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 168,
+    "weight": 61,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.17,
+        "sh": 228,
+        "cmj": 38.5,
+        "abalakov": 41.9,
+        "talla": 168,
+        "peso": 61
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 220,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CERIOLI GENARO",
+    "firstName": "CERIOLI",
+    "lastName": "GENARO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 171,
+    "weight": 70,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.05,
+        "sh": 200,
+        "cmj": 32.1,
+        "abalakov": 35.2,
+        "talla": 171,
+        "peso": 70
+      },
+      "Junio-Julio": {
+        "bronco": 5.39,
+        "sh": 207,
+        "cmj": 36.3,
+        "abalakov": 40.6,
+        "talla": 173,
+        "peso": 72.5
+      },
+      "Noviembre": {
+        "bronco": 211,
+        "sh": 38.3,
+        "cmj": 40.8,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DESWUARDT BENJAMIN",
+    "firstName": "DESWUARDT",
+    "lastName": "BENJAMIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 173,
+    "weight": 105,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 7,
+        "sh": 171,
+        "cmj": 24.6,
+        "abalakov": 30.1,
+        "talla": 173,
+        "peso": 105
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DOMINA JUAN",
+    "firstName": "DOMINA",
+    "lastName": "JUAN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 173,
+    "weight": 67,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.48,
+        "sh": 213,
+        "cmj": 33.2,
+        "abalakov": 40.6,
+        "talla": 173,
+        "peso": 67
+      },
+      "Noviembre": {
+        "bronco": 194,
+        "sh": 34.2,
+        "cmj": 39.6,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ESPINOSA BALTASAR",
+    "firstName": "ESPINOSA",
+    "lastName": "BALTASAR",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 176,
+    "weight": 113,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 18.1,
+        "abalakov": 20.4,
+        "talla": 176,
+        "peso": 113
+      },
+      "Junio-Julio": {
+        "bronco": 6.34,
+        "sh": 137,
+        "cmj": 20.4,
+        "abalakov": 24.6,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 148,
+        "sh": 21.2,
+        "cmj": 23.8,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "EZCURRA SERAFIN",
+    "firstName": "EZCURRA",
+    "lastName": "SERAFIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 170,
+    "weight": 75,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.25,
+        "sh": 206,
+        "cmj": 33.1,
+        "abalakov": 32.1,
+        "talla": 170,
+        "peso": 75
+      },
+      "Junio-Julio": {
+        "bronco": 5.24,
+        "sh": 213,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 171,
+        "peso": 72.5
+      },
+      "Noviembre": {
+        "bronco": 220,
+        "sh": 37.4,
+        "cmj": 44.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GANGEMI FILIPPO",
+    "firstName": "GANGEMI",
+    "lastName": "FILIPPO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 185,
+    "weight": 63.7,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.27,
+        "sh": 224,
+        "cmj": 37.4,
+        "abalakov": 41.8,
+        "talla": 185,
+        "peso": 63.7
+      },
+      "Junio-Julio": {
+        "bronco": 5.01,
+        "sh": 231,
+        "cmj": 44.1,
+        "abalakov": 51.5,
+        "talla": 186,
+        "peso": 66
+      },
+      "Noviembre": {
+        "bronco": 250,
+        "sh": 41.9,
+        "cmj": 46.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GATICA THIAGO",
+    "firstName": "GATICA",
+    "lastName": "THIAGO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 175,
+    "weight": 78,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.37,
+        "sh": 160,
+        "cmj": 25.5,
+        "abalakov": 31.1,
+        "talla": 175,
+        "peso": 78
+      },
+      "Junio-Julio": {
+        "bronco": 6,
+        "sh": 168,
+        "cmj": 26.4,
+        "abalakov": 31.1,
+        "talla": 176,
+        "peso": 75
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GIGENA SALVADOR",
+    "firstName": "GIGENA",
+    "lastName": "SALVADOR",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 169,
+    "weight": 58,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.26,
+        "sh": 197,
+        "cmj": 29.2,
+        "abalakov": 32.1,
+        "talla": 169,
+        "peso": 58
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 170,
+        "peso": 59
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GODOY MATEO",
+    "firstName": "GODOY",
+    "lastName": "MATEO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 160,
+    "weight": 55,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.35,
+        "sh": 147,
+        "cmj": 24.6,
+        "abalakov": 29.2,
+        "talla": 160,
+        "peso": 55
+      },
+      "Junio-Julio": {
+        "bronco": 5.55,
+        "sh": 160,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 160,
+        "peso": 53
+      },
+      "Noviembre": {
+        "bronco": 170,
+        "sh": 29.1,
+        "cmj": 33.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GONZALEZ SANTIAGO",
+    "firstName": "GONZALEZ",
+    "lastName": "SANTIAGO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 170,
+    "weight": 70,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.2,
+        "sh": 226,
+        "cmj": 35.3,
+        "abalakov": 42.9,
+        "talla": 170,
+        "peso": 70
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 169,
+        "peso": 62.5
+      },
+      "Noviembre": {
+        "bronco": 228,
+        "sh": 39.6,
+        "cmj": 45,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GURZOV LORENZO",
+    "firstName": "GURZOV",
+    "lastName": "LORENZO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 174,
+    "weight": 88,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.38,
+        "sh": 173,
+        "cmj": 26.4,
+        "abalakov": 33.2,
+        "talla": 174,
+        "peso": 88
+      },
+      "Junio-Julio": {
+        "bronco": 5.55,
+        "sh": 191,
+        "cmj": 28.5,
+        "abalakov": 32.1,
+        "talla": 175,
+        "peso": 88
+      },
+      "Noviembre": {
+        "bronco": 202,
+        "sh": 28.3,
+        "cmj": 32.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "IGLESIAS FRANCISCO",
+    "firstName": "IGLESIAS",
+    "lastName": "FRANCISCO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 162,
+    "weight": 74,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.49,
+        "sh": 200,
+        "cmj": 29.2,
+        "abalakov": 33.2,
+        "talla": 162,
+        "peso": 74
+      },
+      "Junio-Julio": {
+        "bronco": 5.29,
+        "sh": 192,
+        "cmj": 35.2,
+        "abalakov": 39.6,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 200,
+        "sh": 35.2,
+        "cmj": 36.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "IZAGUIRRE FRANCISCO",
+    "firstName": "IZAGUIRRE",
+    "lastName": "FRANCISCO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 181,
+    "weight": 66.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.34,
+        "sh": 222,
+        "cmj": 32,
+        "abalakov": 34.2,
+        "talla": 181,
+        "peso": 66.5
+      },
+      "Junio-Julio": {
+        "bronco": 5.06,
+        "sh": 211,
+        "cmj": 40.6,
+        "abalakov": 43.1,
+        "talla": 180,
+        "peso": 69.5
+      },
+      "Noviembre": {
+        "bronco": 216,
+        "sh": 37.4,
+        "cmj": 39.6,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "HOARE LISANDRO",
+    "firstName": "HOARE",
+    "lastName": "LISANDRO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 180,
+    "weight": 72.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.27,
+        "sh": 238,
+        "cmj": 36.3,
+        "abalakov": 41.7,
+        "talla": 180,
+        "peso": 72.5
+      },
+      "Noviembre": {
+        "bronco": 234,
+        "sh": 36.3,
+        "cmj": 38.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FIGUEROA CIRO",
+    "firstName": "FIGUEROA",
+    "lastName": "CIRO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 165,
+    "weight": 81,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 33.1,
+        "abalakov": 33.1,
+        "talla": 165,
+        "peso": 81
+      },
+      "Junio-Julio": {
+        "bronco": 5.48,
+        "sh": 199,
+        "cmj": 33.1,
+        "abalakov": 36.3,
+        "talla": 168,
+        "peso": 83
+      },
+      "Noviembre": {
+        "bronco": 210,
+        "sh": 32.2,
+        "cmj": 36.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "KELLER RAFAEL",
+    "firstName": "KELLER",
+    "lastName": "RAFAEL",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 161,
+    "weight": 77,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.2,
+        "sh": 183,
+        "cmj": 29.2,
+        "abalakov": 33.1,
+        "talla": 161,
+        "peso": 77
+      },
+      "Junio-Julio": {
+        "bronco": 5.45,
+        "sh": 185,
+        "cmj": 30.1,
+        "abalakov": 32.1,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 180,
+        "sh": 28.2,
+        "cmj": 31.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "KellyVALENTIN",
+    "firstName": "KellyVALENTIN",
+    "lastName": "",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 181,
+    "weight": 70,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.42,
+        "sh": 225,
+        "cmj": 33.1,
+        "abalakov": 38.5,
+        "talla": 181,
+        "peso": 70
+      },
+      "Junio-Julio": {
+        "bronco": 5.23,
+        "sh": 226,
+        "cmj": 39.6,
+        "abalakov": 40.8,
+        "talla": 181,
+        "peso": 74.5
+      },
+      "Noviembre": {
+        "bronco": 221,
+        "sh": 35.3,
+        "cmj": 39.6,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "LAGOMARSINO JUSTO",
+    "firstName": "LAGOMARSINO",
+    "lastName": "JUSTO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 155,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.25,
+        "sh": 170,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 155,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": 6,
+        "sh": 176,
+        "cmj": 27.2,
+        "abalakov": 31.1,
+        "talla": 159,
+        "peso": 66
+      },
+      "Noviembre": {
+        "bronco": 187,
+        "sh": 28.2,
+        "cmj": 32.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "NOGUEIRA FELIPE",
+    "firstName": "NOGUEIRA",
+    "lastName": "FELIPE",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.45,
+        "sh": 166,
+        "cmj": 30.1,
+        "abalakov": 35.2,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "NUÑEZ GERONIMO",
+    "firstName": "NUÑEZ",
+    "lastName": "GERONIMO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 187,
+    "weight": 79,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 26.4,
+        "abalakov": 30.1,
+        "talla": 187,
+        "peso": 79
+      },
+      "Junio-Julio": {
+        "bronco": 6.08,
+        "sh": 194,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 204,
+        "sh": 26.5,
+        "cmj": 35.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "MUÑOZ ELOI",
+    "firstName": "MUÑOZ",
+    "lastName": "ELOI",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 168,
+    "weight": 80,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.52,
+        "sh": 179,
+        "cmj": 28.2,
+        "abalakov": 31.1,
+        "talla": 168,
+        "peso": 80
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 170,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 177,
+        "peso": 79.5
+      },
+      "Noviembre": {
+        "bronco": 196,
+        "sh": 30.1,
+        "cmj": 30.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ORTI SALVADOR",
+    "firstName": "ORTI",
+    "lastName": "SALVADOR",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 168,
+    "weight": 64,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.39,
+        "sh": 220,
+        "cmj": 37.4,
+        "abalakov": 44.1,
+        "talla": 168,
+        "peso": 64
+      },
+      "Junio-Julio": {
+        "bronco": 5.08,
+        "sh": null,
+        "cmj": 39.6,
+        "abalakov": 46.5,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 242,
+        "sh": 41.9,
+        "cmj": 47.8,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PALACIOS GREGORIO",
+    "firstName": "PALACIOS",
+    "lastName": "GREGORIO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 162,
+    "weight": 60,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 33.2,
+        "abalakov": 37.4,
+        "talla": 162,
+        "peso": 60
+      },
+      "Junio-Julio": {
+        "bronco": 5.15,
+        "sh": 205,
+        "cmj": 37.4,
+        "abalakov": 42.9,
+        "talla": 164,
+        "peso": 58.5
+      },
+      "Noviembre": {
+        "bronco": 218,
+        "sh": 38.5,
+        "cmj": 44.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PERALTA  THIAGO",
+    "firstName": "PERALTA",
+    "lastName": "THIAGO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PORTA VALENTINO",
+    "firstName": "PORTA",
+    "lastName": "VALENTINO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 171,
+    "weight": 85,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 7.36,
+        "sh": 163,
+        "cmj": 25.5,
+        "abalakov": 26.4,
+        "talla": 171,
+        "peso": 85
+      },
+      "Junio-Julio": {
+        "bronco": 6.4,
+        "sh": 168,
+        "cmj": 26.5,
+        "abalakov": 25.5,
+        "talla": 172,
+        "peso": 84.5
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RAMOS AGUSTIN",
+    "firstName": "RAMOS",
+    "lastName": "AGUSTIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 176,
+    "weight": 56,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.28,
+        "sh": 220,
+        "cmj": 37.4,
+        "abalakov": 39.6,
+        "talla": 176,
+        "peso": 56
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "REYES BENICIO",
+    "firstName": "REYES",
+    "lastName": "BENICIO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 180,
+    "weight": 99,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6,
+        "sh": 189,
+        "cmj": 28.2,
+        "abalakov": 33.2,
+        "talla": 180,
+        "peso": 99
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 195,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 180,
+        "peso": 99
+      },
+      "Noviembre": {
+        "bronco": 194,
+        "sh": 34.2,
+        "cmj": 35.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RICO VEGA IÑAKI",
+    "firstName": "RICO",
+    "lastName": "VEGA IÑAKI",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 175,
+    "weight": 76.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.59,
+        "sh": 195,
+        "cmj": 32.1,
+        "abalakov": 37.4,
+        "talla": 175,
+        "peso": 76.5
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 37.4,
+        "abalakov": 39.6,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 195,
+        "sh": 31.1,
+        "cmj": 33.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ROA BENJAMIN",
+    "firstName": "ROA",
+    "lastName": "BENJAMIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 175,
+    "weight": 70,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.44,
+        "sh": 235,
+        "cmj": 40.8,
+        "abalakov": 47.7,
+        "talla": 175,
+        "peso": 70
+      },
+      "Junio-Julio": {
+        "bronco": 5.21,
+        "sh": 242,
+        "cmj": 42.9,
+        "abalakov": 47.7,
+        "talla": 175,
+        "peso": 71
+      },
+      "Noviembre": {
+        "bronco": 237,
+        "sh": 38.5,
+        "cmj": 44.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SANTOS BENJAMIN",
+    "firstName": "SANTOS",
+    "lastName": "BENJAMIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 165,
+    "weight": 60.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.14,
+        "sh": 206,
+        "cmj": 31.1,
+        "abalakov": 35.2,
+        "talla": 165,
+        "peso": 60.5
+      },
+      "Junio-Julio": {
+        "bronco": 5.06,
+        "sh": 216,
+        "cmj": 35.2,
+        "abalakov": 38.5,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 218,
+        "sh": 36.3,
+        "cmj": 38.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SUKAVICIUS JUAN MARTIN",
+    "firstName": "SUKAVICIUS",
+    "lastName": "JUAN MARTIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 173,
+        "sh": 23.8,
+        "cmj": 29.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SWARTZMAN SANTIAGO",
+    "firstName": "SWARTZMAN",
+    "lastName": "SANTIAGO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 182,
+    "weight": 73,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6,
+        "sh": 188,
+        "cmj": 29.2,
+        "abalakov": 32.1,
+        "talla": 182,
+        "peso": 73
+      },
+      "Junio-Julio": {
+        "bronco": 5.53,
+        "sh": 196,
+        "cmj": 27.3,
+        "abalakov": 30.1,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 188,
+        "sh": 29.2,
+        "cmj": 31.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "TURI MANUEL",
+    "firstName": "TURI",
+    "lastName": "MANUEL",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 169,
+    "weight": 103.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 158,
+        "cmj": 19.6,
+        "abalakov": 22.9,
+        "talla": 169,
+        "peso": 103.5
+      },
+      "Noviembre": {
+        "bronco": 162,
+        "sh": 26.5,
+        "cmj": 27.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "URRA BENJAMIN",
+    "firstName": "URRA",
+    "lastName": "BENJAMIN",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 177,
+    "weight": 70,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.52,
+        "sh": 187,
+        "cmj": 26.5,
+        "abalakov": 31.1,
+        "talla": 177,
+        "peso": 70
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "VIVERO ESTEFANO",
+    "firstName": "VIVERO",
+    "lastName": "ESTEFANO",
+    "category": "M15",
+    "sport": "Rugby",
+    "age": 15,
+    "height": 174,
+    "weight": 77,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 201,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 174,
+        "peso": 77
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 20,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ADAN IGNACIO",
+    "firstName": "ADAN",
+    "lastName": "IGNACIO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 178,
+    "weight": 74,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.39,
+        "sh": 250,
+        "cmj": 41.8,
+        "abalakov": 49,
+        "talla": 178,
+        "peso": 74
+      },
+      "Junio-Julio": {
+        "bronco": 4.46,
+        "sh": 250,
+        "cmj": 41.8,
+        "abalakov": 47.7,
+        "talla": 178,
+        "peso": 73.6
+      },
+      "Noviembre": {
+        "bronco": 262,
+        "sh": 44.1,
+        "cmj": 54.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ALEGRIA THIAGO",
+    "firstName": "ALEGRIA",
+    "lastName": "THIAGO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 174,
+    "weight": 84,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 7.09,
+        "sh": 180,
+        "cmj": 29.2,
+        "abalakov": 33.2,
+        "talla": 174,
+        "peso": 84
+      },
+      "Junio-Julio": {
+        "bronco": 6.27,
+        "sh": 163,
+        "cmj": 26.3,
+        "abalakov": 34.2,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ALESIANI GAETANO",
+    "firstName": "ALESIANI",
+    "lastName": "GAETANO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 175,
+    "weight": 88,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.42,
+        "sh": 217,
+        "cmj": 38.5,
+        "abalakov": 42.9,
+        "talla": 175,
+        "peso": 88
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ALONSO",
+    "firstName": "ALONSO",
+    "lastName": "",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 206,
+        "sh": 46.5,
+        "cmj": 52.8,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "BREIDE FELIPE",
+    "firstName": "BREIDE",
+    "lastName": "FELIPE",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 186,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.25,
+        "sh": 243,
+        "cmj": 39.6,
+        "abalakov": 45.3,
+        "talla": 186,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": 5.23,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 246,
+        "sh": 40.8,
+        "cmj": 44.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "BRIZUELA MATIAS",
+    "firstName": "BRIZUELA",
+    "lastName": "MATIAS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 172,
+    "weight": 71,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 6,
+        "sh": 188,
+        "cmj": 35.3,
+        "abalakov": 45.3,
+        "talla": 172,
+        "peso": 71
+      },
+      "Noviembre": {
+        "bronco": 232,
+        "sh": 42.9,
+        "cmj": 47.7,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CASTRO JUAN",
+    "firstName": "CASTRO",
+    "lastName": "JUAN",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 209,
+        "cmj": 36.3,
+        "abalakov": 40.6,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "KASUR MATIAS",
+    "firstName": "KASUR",
+    "lastName": "MATIAS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 196,
+        "cmj": 31.1,
+        "abalakov": 37.4,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DE DONATO VALENTINO",
+    "firstName": "DE",
+    "lastName": "DONATO VALENTINO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 176,
+    "weight": 76,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.39,
+        "sh": 221,
+        "cmj": 35.3,
+        "abalakov": 44,
+        "talla": 176,
+        "peso": 76
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 222,
+        "sh": 38.5,
+        "cmj": 41.7,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DVOSKIN MATEO",
+    "firstName": "DVOSKIN",
+    "lastName": "MATEO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 165,
+    "weight": 55,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.38,
+        "sh": 212,
+        "cmj": 41.8,
+        "abalakov": 46.5,
+        "talla": 165,
+        "peso": 55
+      },
+      "Junio-Julio": {
+        "bronco": 5.03,
+        "sh": 234,
+        "cmj": 40.8,
+        "abalakov": 42.9,
+        "talla": 165,
+        "peso": 58.7
+      },
+      "Noviembre": {
+        "bronco": 249,
+        "sh": 45.3,
+        "cmj": 49,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FABRIS LUCAS",
+    "firstName": "FABRIS",
+    "lastName": "LUCAS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.19,
+        "sh": 225,
+        "cmj": 37.4,
+        "abalakov": 45.3,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FLORES IAN",
+    "firstName": "FLORES",
+    "lastName": "IAN",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 168,
+    "weight": 59,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.29,
+        "sh": 180,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 168,
+        "peso": 59
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GONZALEZ FERMIN",
+    "firstName": "GONZALEZ",
+    "lastName": "FERMIN",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 173,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.25,
+        "sh": 224,
+        "cmj": 37.4,
+        "abalakov": 42.9,
+        "talla": 173,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": 5.18,
+        "sh": 220,
+        "cmj": 41.9,
+        "abalakov": 44.1,
+        "talla": 173,
+        "peso": 65
+      },
+      "Noviembre": {
+        "bronco": 242,
+        "sh": 44.1,
+        "cmj": 45.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GOROSTIZA BELTRÁN",
+    "firstName": "GOROSTIZA",
+    "lastName": "BELTRÁN",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 176,
+    "weight": 69,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.17,
+        "sh": 219,
+        "cmj": 37.4,
+        "abalakov": 39.6,
+        "talla": 176,
+        "peso": 69
+      },
+      "Junio-Julio": {
+        "bronco": 4.56,
+        "sh": 224,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 177,
+        "peso": 72
+      },
+      "Noviembre": {
+        "bronco": 231,
+        "sh": 41.8,
+        "cmj": 45.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "LAJE JUSTO",
+    "firstName": "LAJE",
+    "lastName": "JUSTO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 177,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.44,
+        "sh": 245,
+        "cmj": 45.3,
+        "abalakov": 51.5,
+        "talla": 177,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "MONTAÑONA LORENZO",
+    "firstName": "MONTAÑONA",
+    "lastName": "LORENZO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 175,
+    "weight": 66,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.31,
+        "sh": 232,
+        "cmj": 38.5,
+        "abalakov": 45.3,
+        "talla": 175,
+        "peso": 66
+      },
+      "Junio-Julio": {
+        "bronco": 5.23,
+        "sh": 217,
+        "cmj": 42.9,
+        "abalakov": 49,
+        "talla": 175,
+        "peso": 67.3
+      },
+      "Noviembre": {
+        "bronco": 233,
+        "sh": 42.9,
+        "cmj": 47.7,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "MOREIRO MATEO",
+    "firstName": "MOREIRO",
+    "lastName": "MATEO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 180,
+    "weight": 61.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.24,
+        "sh": 192,
+        "cmj": 31.1,
+        "abalakov": 36.3,
+        "talla": 180,
+        "peso": 61.5
+      },
+      "Noviembre": {
+        "bronco": 198,
+        "sh": 33.2,
+        "cmj": 35.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "MUÑOZ JOAQUIN",
+    "firstName": "MUÑOZ",
+    "lastName": "JOAQUIN",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 167,
+    "weight": 83,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.58,
+        "sh": 197,
+        "cmj": 30.1,
+        "abalakov": 32.1,
+        "talla": 167,
+        "peso": 83
+      },
+      "Noviembre": {
+        "bronco": 200,
+        "sh": 27.4,
+        "cmj": 31.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PARIS TOMAS",
+    "firstName": "PARIS",
+    "lastName": "TOMAS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 180,
+    "weight": 86,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6,
+        "sh": 240,
+        "cmj": 43.1,
+        "abalakov": 47.5,
+        "talla": 180,
+        "peso": 86
+      },
+      "Junio-Julio": {
+        "bronco": 5.28,
+        "sh": 235,
+        "cmj": 44.1,
+        "abalakov": 44.1,
+        "talla": 180,
+        "peso": 85.5
+      },
+      "Noviembre": {
+        "bronco": 246,
+        "sh": 38.5,
+        "cmj": 50.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PEÑA FRANCISCO",
+    "firstName": "PEÑA",
+    "lastName": "FRANCISCO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 189,
+    "weight": 69,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.4,
+        "sh": 235,
+        "cmj": 37.4,
+        "abalakov": 47.7,
+        "talla": 189,
+        "peso": 69
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 191,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 225,
+        "sh": 41.8,
+        "cmj": 47.8,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SCHLAPSER TOMAS",
+    "firstName": "SCHLAPSER",
+    "lastName": "TOMAS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 182,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 7,
+        "sh": 156,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 182,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "TEYSSEIRA SIMON",
+    "firstName": "TEYSSEIRA",
+    "lastName": "SIMON",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 172,
+    "weight": 87,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 25.2,
+        "abalakov": 29.2,
+        "talla": 172,
+        "peso": 87
+      },
+      "Junio-Julio": {
+        "bronco": 6,
+        "sh": 183,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 193,
+        "sh": 26.4,
+        "cmj": 33.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "TORRES MIQUEAS",
+    "firstName": "TORRES",
+    "lastName": "MIQUEAS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 175,
+    "weight": 52,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 7,
+        "sh": 188,
+        "cmj": 29.2,
+        "abalakov": 32.1,
+        "talla": 175,
+        "peso": 52
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "TURNER EMILIANO",
+    "firstName": "TURNER",
+    "lastName": "EMILIANO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 188,
+    "weight": 120,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.55,
+        "sh": 204,
+        "cmj": 32.1,
+        "abalakov": 36.3,
+        "talla": 188,
+        "peso": 120
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 196,
+        "cmj": 34.2,
+        "abalakov": 36.3,
+        "talla": 187,
+        "peso": 120
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "VAIRA FERMIN",
+    "firstName": "VAIRA",
+    "lastName": "FERMIN",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 176,
+    "weight": 85,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.47,
+        "sh": 222,
+        "cmj": 36.3,
+        "abalakov": 39.8,
+        "talla": 176,
+        "peso": 85
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 206,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 178,
+        "peso": 88.5
+      },
+      "Noviembre": {
+        "bronco": 216,
+        "sh": 40.6,
+        "cmj": 44.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ZAPATA THIAGO",
+    "firstName": "ZAPATA",
+    "lastName": "THIAGO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 182,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.38,
+        "sh": 220,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 182,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 229,
+        "sh": 39.6,
+        "cmj": 45.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ZOVICH SANTIAGO",
+    "firstName": "ZOVICH",
+    "lastName": "SANTIAGO",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 170,
+    "weight": 71,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.35,
+        "sh": 210,
+        "cmj": 36.3,
+        "abalakov": 38.5,
+        "talla": 170,
+        "peso": 71
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 214,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 170,
+        "peso": 70
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ZUÑIGA MARCOS",
+    "firstName": "ZUÑIGA",
+    "lastName": "MARCOS",
+    "category": "M16",
+    "sport": "Rugby",
+    "age": 16,
+    "height": 181,
+    "weight": 107,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": 200,
+        "cmj": 30.1,
+        "abalakov": 32.1,
+        "talla": 181,
+        "peso": 107
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 183,
+        "peso": 99
+      },
+      "Noviembre": {
+        "bronco": 186,
+        "sh": 31.1,
+        "cmj": 33.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 25,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FEBRERO MARZO 2026",
+    "firstName": "FEBRERO",
+    "lastName": "MARZO 2026",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": "URAV",
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": "URAV"
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ALCAZAR EMANUEL",
+    "firstName": "ALCAZAR",
+    "lastName": "EMANUEL",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.18,
+        "sh": 205,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.55,
+        "sh": 210,
+        "cmj": 35.2,
+        "abalakov": 38.5,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 221,
+        "sh": 41.8,
+        "cmj": 42.9,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ALKAYAGA IÑAKI",
+    "firstName": "ALKAYAGA",
+    "lastName": "IÑAKI",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 172,
+    "weight": 93.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.18,
+        "sh": 225,
+        "cmj": 38.3,
+        "abalakov": 36.3,
+        "talla": 172,
+        "peso": 93.5
+      },
+      "Junio-Julio": {
+        "bronco": 5.53,
+        "sh": 217,
+        "cmj": 38.5,
+        "abalakov": 39.7,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": 38.5,
+        "cmj": 43.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "BASSINO TOMMASO",
+    "firstName": "BASSINO",
+    "lastName": "TOMMASO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 166,
+    "weight": 60,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.04,
+        "sh": 235,
+        "cmj": 40.8,
+        "abalakov": 43.1,
+        "talla": 166,
+        "peso": 60
+      },
+      "Junio-Julio": {
+        "bronco": 5,
+        "sh": 243,
+        "cmj": 40.8,
+        "abalakov": 46.5,
+        "talla": 166,
+        "peso": 62
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": 42.9,
+        "cmj": 50.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "BILÓ BRUNO",
+    "firstName": "BILÓ",
+    "lastName": "BRUNO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 183,
+    "weight": 77,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.13,
+        "sh": 240,
+        "cmj": 38.5,
+        "abalakov": 43.1,
+        "talla": 183,
+        "peso": 77
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CANDIA SANTIAGO",
+    "firstName": "CANDIA",
+    "lastName": "SANTIAGO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 185,
+    "weight": 83,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.41,
+        "sh": 226,
+        "cmj": 36.3,
+        "abalakov": 40.6,
+        "talla": 185,
+        "peso": 83
+      },
+      "Junio-Julio": {
+        "bronco": 5.28,
+        "sh": 235,
+        "cmj": 35.2,
+        "abalakov": 40.8,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CAÑAS TIZIANO",
+    "firstName": "CAÑAS",
+    "lastName": "TIZIANO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 183,
+    "weight": 93.5,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.32,
+        "sh": 236,
+        "cmj": 39.6,
+        "abalakov": 47.7,
+        "talla": 183,
+        "peso": 93.5
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CARDELINO",
+    "firstName": "CARDELINO",
+    "lastName": "",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 170,
+    "weight": 69,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.18,
+        "sh": 245,
+        "cmj": 47.7,
+        "abalakov": 52.8,
+        "talla": 170,
+        "peso": 69
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CARRERA LUCAS",
+    "firstName": "CARRERA",
+    "lastName": "LUCAS",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 169,
+    "weight": 90,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.28,
+        "sh": 193,
+        "cmj": 30.2,
+        "abalakov": 32.2,
+        "talla": 169,
+        "peso": 90
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 31.1,
+        "abalakov": 29.1,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "CID BAUTISTA",
+    "firstName": "CID",
+    "lastName": "BAUTISTA",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 175,
+    "weight": 75,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5,
+        "sh": 262,
+        "cmj": 45.3,
+        "abalakov": 55.4,
+        "talla": 175,
+        "peso": 75
+      },
+      "Junio-Julio": {
+        "bronco": 5.13,
+        "sh": 255,
+        "cmj": 47.7,
+        "abalakov": 55.5,
+        "talla": 177,
+        "peso": 75
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DEL AGUILA LUKAS",
+    "firstName": "DEL",
+    "lastName": "AGUILA LUKAS",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 180,
+    "weight": 75,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.18,
+        "sh": 172,
+        "cmj": 24.7,
+        "abalakov": 27.4,
+        "talla": 180,
+        "peso": 75
+      },
+      "Junio-Julio": {
+        "bronco": 5.25,
+        "sh": 170,
+        "cmj": 28.5,
+        "abalakov": 29.2,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DIAZ MAXIMO",
+    "firstName": "DIAZ",
+    "lastName": "MAXIMO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 179,
+    "weight": 80,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.26,
+        "sh": 240,
+        "cmj": 38.5,
+        "abalakov": 44.1,
+        "talla": 179,
+        "peso": 80
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": 43.1,
+        "cmj": 50.3,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "DE SWARDT JOAQUIN",
+    "firstName": "DE",
+    "lastName": "SWARDT JOAQUIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 188,
+    "weight": 85,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.45,
+        "sh": 232,
+        "cmj": 40.8,
+        "abalakov": 46.5,
+        "talla": 188,
+        "peso": 85
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ESTEVEZ MARTIN",
+    "firstName": "ESTEVEZ",
+    "lastName": "MARTIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 186,
+    "weight": 71,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 40.8,
+        "abalakov": 45.3,
+        "talla": 186,
+        "peso": 71
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FERNANDEZ OCTAVIO",
+    "firstName": "FERNANDEZ",
+    "lastName": "OCTAVIO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 183,
+    "weight": 100,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.35,
+        "sh": 224,
+        "cmj": 37.4,
+        "abalakov": 42.9,
+        "talla": 183,
+        "peso": 100
+      },
+      "Junio-Julio": {
+        "bronco": 5.19,
+        "sh": 222,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FERNANDEZ SANTIAGO",
+    "firstName": "FERNANDEZ",
+    "lastName": "SANTIAGO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 172,
+    "weight": 78,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.39,
+        "sh": 220,
+        "cmj": 29.2,
+        "abalakov": 37.4,
+        "talla": 172,
+        "peso": 78
+      },
+      "Junio-Julio": {
+        "bronco": 5.03,
+        "sh": 218,
+        "cmj": 33.1,
+        "abalakov": 39.6,
+        "talla": 174,
+        "peso": 75
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "FUENTES BAUTISTA",
+    "firstName": "FUENTES",
+    "lastName": "BAUTISTA",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 181,
+    "weight": 73,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.16,
+        "sh": 250,
+        "cmj": 50.3,
+        "abalakov": 59.9,
+        "talla": 181,
+        "peso": 73
+      },
+      "Junio-Julio": {
+        "bronco": 5.06,
+        "sh": null,
+        "cmj": 54.1,
+        "abalakov": 58.2,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": 54.2,
+        "cmj": 58,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GALLUCCI LUCIANO",
+    "firstName": "GALLUCCI",
+    "lastName": "LUCIANO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 184,
+    "weight": 101,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.55,
+        "sh": 211,
+        "cmj": 28.2,
+        "abalakov": 31.1,
+        "talla": 184,
+        "peso": 101
+      },
+      "Junio-Julio": {
+        "bronco": 5.39,
+        "sh": 216,
+        "cmj": 37.4,
+        "abalakov": 39.6,
+        "talla": 185,
+        "peso": 100
+      },
+      "Noviembre": {
+        "bronco": 228,
+        "sh": 36.3,
+        "cmj": 41.8,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GARCIA FELIPE",
+    "firstName": "GARCIA",
+    "lastName": "FELIPE",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.42,
+        "sh": 257,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 6,
+        "sh": 266,
+        "cmj": 42.9,
+        "abalakov": 45.3,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 258,
+        "sh": 44.1,
+        "cmj": 49,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GELVEZ RENZO",
+    "firstName": "GELVEZ",
+    "lastName": "RENZO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 177,
+    "weight": 75,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.36,
+        "sh": 260,
+        "cmj": 44.1,
+        "abalakov": 49,
+        "talla": 177,
+        "peso": 75
+      },
+      "Junio-Julio": {
+        "bronco": 5.11,
+        "sh": 264,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 180,
+        "peso": 70
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GEMMA GENARO",
+    "firstName": "GEMMA",
+    "lastName": "GENARO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 180,
+    "weight": 80,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.19,
+        "sh": 220,
+        "cmj": 39.5,
+        "abalakov": 44.1,
+        "talla": 180,
+        "peso": 80
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GOMEZ IGNACIO",
+    "firstName": "GOMEZ",
+    "lastName": "IGNACIO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 176,
+    "weight": 83,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.29,
+        "sh": 224,
+        "cmj": 38.5,
+        "abalakov": 41.8,
+        "talla": 176,
+        "peso": 83
+      },
+      "Junio-Julio": {
+        "bronco": 5.25,
+        "sh": 235,
+        "cmj": 34.2,
+        "abalakov": 39.6,
+        "talla": 176,
+        "peso": 86
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GUINDER TADEO",
+    "firstName": "GUINDER",
+    "lastName": "TADEO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 190,
+    "weight": 82,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.29,
+        "sh": 268,
+        "cmj": 41.8,
+        "abalakov": 52.8,
+        "talla": 190,
+        "peso": 82
+      },
+      "Junio-Julio": {
+        "bronco": 5.45,
+        "sh": 254,
+        "cmj": 45.3,
+        "abalakov": 52.8,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "GURZOV FACUNDO",
+    "firstName": "GURZOV",
+    "lastName": "FACUNDO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 190,
+    "weight": 90,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.38,
+        "sh": 227,
+        "cmj": 34.2,
+        "abalakov": 34.2,
+        "talla": 190,
+        "peso": 90
+      },
+      "Junio-Julio": {
+        "bronco": 5.57,
+        "sh": 226,
+        "cmj": 37.4,
+        "abalakov": 40.6,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "HERRERA RAMIRO",
+    "firstName": "HERRERA",
+    "lastName": "RAMIRO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 173,
+    "weight": 76,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 42.9,
+        "abalakov": 49,
+        "talla": 173,
+        "peso": 76
+      },
+      "Junio-Julio": {
+        "bronco": 4.54,
+        "sh": 236,
+        "cmj": 46.5,
+        "abalakov": 52.8,
+        "talla": 174,
+        "peso": 75
+      },
+      "Noviembre": {
+        "bronco": 244,
+        "sh": 47.7,
+        "cmj": 51.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "HERNANDEZ LAUREANO",
+    "firstName": "HERNANDEZ",
+    "lastName": "LAUREANO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 185,
+    "weight": 105,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 7.21,
+        "sh": 201,
+        "cmj": 35.2,
+        "abalakov": 38.5,
+        "talla": 185,
+        "peso": 105
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 219,
+        "cmj": 36.3,
+        "abalakov": 37.4,
+        "talla": 186,
+        "peso": 112
+      },
+      "Noviembre": {
+        "bronco": 228,
+        "sh": 35.2,
+        "cmj": 38.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "IZAGUIRRE MANUEL",
+    "firstName": "IZAGUIRRE",
+    "lastName": "MANUEL",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 183,
+    "weight": 73,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.05,
+        "sh": 245,
+        "cmj": 36.3,
+        "abalakov": 44.1,
+        "talla": 183,
+        "peso": 73
+      },
+      "Junio-Julio": {
+        "bronco": 4.59,
+        "sh": 241,
+        "cmj": 40.8,
+        "abalakov": 46.5,
+        "talla": 184,
+        "peso": 72
+      },
+      "Noviembre": {
+        "bronco": 250,
+        "sh": 42.9,
+        "cmj": 48.9,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "JORGE AGUSTIN",
+    "firstName": "JORGE",
+    "lastName": "AGUSTIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 185,
+    "weight": 77,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 4.52,
+        "sh": 265,
+        "cmj": 51.5,
+        "abalakov": 60.7,
+        "talla": 185,
+        "peso": 77
+      },
+      "Junio-Julio": {
+        "bronco": 4.34,
+        "sh": 270,
+        "cmj": 52.8,
+        "abalakov": 62.1,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 273,
+        "sh": 54.1,
+        "cmj": 63.6,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "LUNA FEDE",
+    "firstName": "LUNA",
+    "lastName": "FEDE",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 174,
+    "weight": 60,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 227,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 174,
+        "peso": 60
+      },
+      "Noviembre": {
+        "bronco": 233,
+        "sh": 37.4,
+        "cmj": 39.6,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "NUGUES FERMIN",
+    "firstName": "NUGUES",
+    "lastName": "FERMIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.15,
+        "sh": 247,
+        "cmj": 51.5,
+        "abalakov": 63.5,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "NUÑEZ BAUTISTA",
+    "firstName": "NUÑEZ",
+    "lastName": "BAUTISTA",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 183,
+    "weight": 83,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.49,
+        "sh": 225,
+        "cmj": null,
+        "abalakov": null,
+        "talla": 183,
+        "peso": 83
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "MAXWELL JERONIMO",
+    "firstName": "MAXWELL",
+    "lastName": "JERONIMO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 180,
+    "weight": 65,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.05,
+        "sh": 231,
+        "cmj": 36.3,
+        "abalakov": 45.3,
+        "talla": 180,
+        "peso": 65
+      },
+      "Junio-Julio": {
+        "bronco": 5.06,
+        "sh": 241,
+        "cmj": 44.1,
+        "abalakov": 49,
+        "talla": 181,
+        "peso": 66
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "MUSSARI JUSTO MANUEL",
+    "firstName": "MUSSARI",
+    "lastName": "JUSTO MANUEL",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.55,
+        "sh": 206,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 6.27,
+        "sh": 213,
+        "cmj": 32.1,
+        "abalakov": 37.4,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "ORTI BALTASAR",
+    "firstName": "ORTI",
+    "lastName": "BALTASAR",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 179,
+    "weight": 76,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.38,
+        "sh": 253,
+        "cmj": 40.8,
+        "abalakov": 46.5,
+        "talla": 179,
+        "peso": 76
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PERALTA MANUEL",
+    "firstName": "PERALTA",
+    "lastName": "MANUEL",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 173,
+    "weight": 69,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 39.6,
+        "abalakov": 42,
+        "talla": 173,
+        "peso": 69
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 227,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PERAZZO FRANCO",
+    "firstName": "PERAZZO",
+    "lastName": "FRANCO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 177,
+    "weight": 121,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 27.4,
+        "abalakov": 32.1,
+        "talla": 177,
+        "peso": 121
+      },
+      "Junio-Julio": {
+        "bronco": 6.56,
+        "sh": 191,
+        "cmj": 25.5,
+        "abalakov": 28.2,
+        "talla": 178,
+        "peso": 126
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "PEREZ JOAQUIN",
+    "firstName": "PEREZ",
+    "lastName": "JOAQUIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 188,
+    "weight": 106,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.11,
+        "sh": null,
+        "cmj": 36.3,
+        "abalakov": 41.8,
+        "talla": 188,
+        "peso": 106
+      },
+      "Junio-Julio": {
+        "bronco": 5.08,
+        "sh": 256,
+        "cmj": 46.5,
+        "abalakov": 50.3,
+        "talla": 189,
+        "peso": 106
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "QUINTANA SEBASTIAN",
+    "firstName": "QUINTANA",
+    "lastName": "SEBASTIAN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 176,
+    "weight": 79,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5,
+        "sh": 232,
+        "cmj": 38.5,
+        "abalakov": 45.3,
+        "talla": 176,
+        "peso": 79
+      },
+      "Junio-Julio": {
+        "bronco": 5.26,
+        "sh": 216,
+        "cmj": 39.6,
+        "abalakov": 46.5,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 231,
+        "sh": 39.5,
+        "cmj": 46.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RECCHIA LAUTARO",
+    "firstName": "RECCHIA",
+    "lastName": "LAUTARO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.48,
+        "sh": 220,
+        "cmj": 36.3,
+        "abalakov": 44.1,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RIMMELE MATEJ",
+    "firstName": "RIMMELE",
+    "lastName": "MATEJ",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 177,
+    "weight": 73,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.19,
+        "sh": 243,
+        "cmj": 40.8,
+        "abalakov": 46.5,
+        "talla": 177,
+        "peso": 73
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 228,
+        "cmj": 41.8,
+        "abalakov": 46.5,
+        "talla": 177,
+        "peso": 74
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RIVAS BENJAMIN",
+    "firstName": "RIVAS",
+    "lastName": "BENJAMIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 6.51,
+        "sh": 180,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": 191,
+        "cmj": 26.5,
+        "abalakov": 34.2,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RODRIGUEZ JOAQUIN",
+    "firstName": "RODRIGUEZ",
+    "lastName": "JOAQUIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.11,
+        "sh": 228,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "RUBIÑOS BRUNO",
+    "firstName": "RUBIÑOS",
+    "lastName": "BRUNO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 182,
+    "weight": 73,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 39.6,
+        "abalakov": 46.7,
+        "talla": 182,
+        "peso": 73
+      },
+      "Junio-Julio": {
+        "bronco": 4.54,
+        "sh": 245,
+        "cmj": 44.1,
+        "abalakov": 47.7,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SANCHEZ JUAN CRUZ",
+    "firstName": "SANCHEZ",
+    "lastName": "JUAN CRUZ",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 170,
+    "weight": 66,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": 31.1,
+        "abalakov": 35.2,
+        "talla": 170,
+        "peso": 66
+      },
+      "Junio-Julio": {
+        "bronco": 5.17,
+        "sh": 209,
+        "cmj": 32.2,
+        "abalakov": 40.8,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 193,
+        "sh": 30.1,
+        "cmj": 34.2,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SCIANCA LISANDRO",
+    "firstName": "SCIANCA",
+    "lastName": "LISANDRO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 170,
+    "weight": 70,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.27,
+        "sh": 253,
+        "cmj": 45.3,
+        "abalakov": 50.3,
+        "talla": 170,
+        "peso": 70
+      },
+      "Junio-Julio": {
+        "bronco": 5.16,
+        "sh": 252,
+        "cmj": 42,
+        "abalakov": 50.3,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SCIANCA MARCOS",
+    "firstName": "SCIANCA",
+    "lastName": "MARCOS",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 180,
+    "weight": 77,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.05,
+        "sh": 238,
+        "cmj": 39.6,
+        "abalakov": 41.9,
+        "talla": 180,
+        "peso": 77
+      },
+      "Junio-Julio": {
+        "bronco": 5.05,
+        "sh": 242,
+        "cmj": 38.5,
+        "abalakov": 41.9,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SMITH LUCAS",
+    "firstName": "SMITH",
+    "lastName": "LUCAS",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 181,
+    "weight": 118,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 6.39,
+        "sh": 207,
+        "cmj": 36.3,
+        "abalakov": 37.7,
+        "talla": 181,
+        "peso": 118
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SOLARI SIMON",
+    "firstName": "SOLARI",
+    "lastName": "SIMON",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 182,
+    "weight": 83,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.18,
+        "sh": 246,
+        "cmj": 40.6,
+        "abalakov": 46.5,
+        "talla": 182,
+        "peso": 83
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "SUAZOLA IGNACIO",
+    "firstName": "SUAZOLA",
+    "lastName": "IGNACIO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 175,
+    "weight": 73,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.38,
+        "sh": 200,
+        "cmj": 34.2,
+        "abalakov": 38.5,
+        "talla": 175,
+        "peso": 73
+      },
+      "Junio-Julio": {
+        "bronco": 4.51,
+        "sh": 265,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": 36.3,
+        "cmj": 39.5,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "TARIFEÑO IÑAKI",
+    "firstName": "TARIFEÑO",
+    "lastName": "IÑAKI",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 172,
+    "weight": 59,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.19,
+        "sh": 227,
+        "cmj": 34.2,
+        "abalakov": 41.7,
+        "talla": 172,
+        "peso": 59
+      },
+      "Junio-Julio": {
+        "bronco": 5.19,
+        "sh": 225,
+        "cmj": 36.3,
+        "abalakov": 44.1,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": 36.3,
+        "cmj": 41.9,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "URRA GASTON",
+    "firstName": "URRA",
+    "lastName": "GASTON",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 171,
+    "weight": 106,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 6.43,
+        "sh": 220,
+        "cmj": 38.5,
+        "abalakov": 42.9,
+        "talla": 171,
+        "peso": 106
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "VARELA OLID JUAN",
+    "firstName": "VARELA",
+    "lastName": "OLID JUAN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": 185,
+    "weight": 95,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 5.41,
+        "sh": 228,
+        "cmj": 33.2,
+        "abalakov": 36.3,
+        "talla": 185,
+        "peso": 95
+      },
+      "Junio-Julio": {
+        "bronco": 5.45,
+        "sh": 225,
+        "cmj": 37.6,
+        "abalakov": 41.8,
+        "talla": 185,
+        "peso": 97
+      },
+      "Noviembre": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "VALLE TIZIANO",
+    "firstName": "VALLE",
+    "lastName": "TIZIANO",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": null,
+        "sh": null,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 265,
+        "sh": 52.8,
+        "cmj": 62.1,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  },
+  {
+    "name": "VERGARA JOAQUIN",
+    "firstName": "VERGARA",
+    "lastName": "JOAQUIN",
+    "category": "M18",
+    "sport": "Rugby",
+    "age": 18,
+    "height": null,
+    "weight": null,
+    "tests": {
+      "Febrero-Marzo": {
+        "bronco": 4.55,
+        "sh": 237,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Junio-Julio": {
+        "bronco": 5.09,
+        "sh": 240,
+        "cmj": null,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      },
+      "Noviembre": {
+        "bronco": 255,
+        "sh": 39.6,
+        "cmj": 41.7,
+        "abalakov": null,
+        "talla": null,
+        "peso": null
+      }
+    },
+    "gps": null,
+    "matches": {
+      "played": 30,
+      "wins": null,
+      "season": "2026"
+    },
+    "injuries": null,
+    "attendance": {}
+  }
+]
